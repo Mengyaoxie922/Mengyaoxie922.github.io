@@ -3,6 +3,17 @@
 
 <p>{{ resume.introduction[page_language] | escape }}</p>
 
+<section class="resume-section" aria-labelledby="admissions">
+  <h2 id="admissions">{{ language_ui.admissions }}</h2>
+  <p>{{ resume.admissions.overview[page_language] | escape }}</p>
+  <ul>
+    {% for milestone in resume.admissions.milestones %}
+      <li>{{ milestone[page_language] | escape }}</li>
+    {% endfor %}
+  </ul>
+  <p>{{ resume.admissions.internships[page_language] | escape }}</p>
+</section>
+
 <section class="resume-section" aria-labelledby="publications">
   <h2 id="publications">{{ language_ui.publications }}</h2>
   <ul class="resume-publications">

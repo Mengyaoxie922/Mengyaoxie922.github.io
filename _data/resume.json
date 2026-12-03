@@ -3,6 +3,21 @@
     "en": "I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences. My research focuses on dynamic compilation and system security, including cross-instruction-set virtualization and system defense.",
     "zh": "我现任中国科学院计算技术研究所副研究员。我的研究方向为动态编译与系统安全，包括跨指令集虚拟化、系统防御等。"
   },
+  "admissions": {
+    "overview": {
+      "en": "The Institute of Computing Technology typically follows the schedule below for graduate admissions. Check the institute’s admissions notices for this year’s dates.",
+      "zh": "计算所每年的研究生招生大致按以下时间安排，具体日期以当年招生通知为准。"
+    },
+    "milestones": [
+      { "en": "Chunwei Program (around May)", "zh": "春闱计划（5 月左右）" },
+      { "en": "Summer School (around July)", "zh": "暑期班（7 月左右）" },
+      { "en": "Graduate admission by recommendation (around September)", "zh": "保研推免（9 月左右）" }
+    ],
+    "internships": {
+      "en": "Our research group welcomes undergraduate interns.",
+      "zh": "欢迎本科生来课题组实习。"
+    }
+  },
   "publications": [
     {
       "title": "Fuzzing JavaScript JIT Compilers With Optimization Path Feedback",
