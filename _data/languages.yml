@@ -21,6 +21,7 @@ en:
   service: Academic Services
   service_groups:
     program_committee: Program Committee
+    reserve_reviewer: Reserve Reviewer
     journal_reviewer: Journal Reviewer
     professional_service: Professional Service
   co_first: co-first
@@ -53,6 +54,7 @@ zh:
   service: 学术服务
   service_groups:
     program_committee: 程序委员会委员
+    reserve_reviewer: 后备审稿人
     journal_reviewer: 期刊审稿人
     professional_service: 学术任职
   co_first: 共同第一作者

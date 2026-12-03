@@ -1,8 +1,21 @@
 {
   "checked_on": "2026-11-27",
+  "updated_on": "2026-12-03",
   "scope": "Maintenance evidence for academic service entries; not rendered on the website. Public verification and user-confirmed information are distinguished below.",
   "style_reference": "https://zhexwang.github.io/",
   "entries": [
+    {
+      "organization": "European Conference on Computer Systems",
+      "year": 2027,
+      "role": "Reserve Reviewer",
+      "verification": "user_confirmed_2026-12-03",
+      "sources": [
+        "https://2027.eurosys.org/cfp.html",
+        "https://kirchhoff.github.io/",
+        "https://www.yifancai.tech/files/YifanCai.pdf"
+      ],
+      "notes": "The user confirmed EuroSys 2027 and explicitly requested the Reserve Reviewer title on 2026-12-03 after describing author-nominated reviewing service. The official CFP verifies the conference name and edition. Wenda Tang and Yifan Cai use Reserve Reviewer for their own EuroSys 2027 Fall-cycle service; these records support terminology only, not Mengyao Xie's appointment. No official public record confirming the user's individual appointment or the author-nomination mechanism was located."
+    },
     {
       "organization": "IFIP International Conference on Network and Parallel Computing",
       "year": 2026,

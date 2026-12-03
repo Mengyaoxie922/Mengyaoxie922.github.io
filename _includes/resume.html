@@ -49,7 +49,7 @@ Patents are temporarily hidden; keep the section and data for later use.
 
 <section class="resume-section" aria-labelledby="academic-services">
   <h2 id="academic-services">{{ language_ui.service }}</h2>
-  {% assign service_groups = "program_committee,journal_reviewer,professional_service" | split: "," %}
+  {% assign service_groups = "program_committee,reserve_reviewer,journal_reviewer,professional_service" | split: "," %}
   {% for group in service_groups %}
     {% assign services = resume.service | where: "group", group %}
     {% if services.size > 0 %}

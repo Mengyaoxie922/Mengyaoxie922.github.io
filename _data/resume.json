@@ -284,6 +284,18 @@
   ],
   "service": [
     {
+      "group": "reserve_reviewer",
+      "year": 2027,
+      "organization": {
+        "en": "European Conference on Computer Systems (EuroSys)",
+        "zh": "欧洲计算机系统会议（EuroSys）"
+      },
+      "role": {
+        "en": "Reserve Reviewer",
+        "zh": "后备审稿人"
+      }
+    },
+    {
       "group": "program_committee",
       "year": 2026,
       "organization": {
