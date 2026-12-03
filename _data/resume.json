@@ -1,7 +1,7 @@
 {
   "introduction": {
-    "en": "I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences. My research focuses on dynamic compilation and system security, including cross-instruction-set virtualization and system defense.",
-    "zh": "我现任中国科学院计算技术研究所副研究员。我的研究方向为动态编译与系统安全，包括跨指令集虚拟化、系统防御等。"
+    "en": "I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences (ICT), where I advise master’s students. After my undergraduate studies at Zhengzhou University, I earned my PhD in computer architecture at ICT in 2022. I study dynamic compilation and systems security, with a focus on efficient binary translation across instruction sets and hardware support for isolating components within a process. My collaborators and I received a Best Paper Honorable Mention at ACM CCS 2022 for CETIS and a Distinguished Paper Award at ACM CCS 2023 for PANIC, two papers on memory isolation.",
+    "zh": "我是中国科学院计算技术研究所副研究员、硕士生导师。本科毕业于郑州大学，2022 年在计算所获得计算机系统结构专业博士学位。我主要研究动态编译与系统安全，关注跨指令集二进制翻译的性能优化，以及如何利用处理器的硬件机制隔离同一进程中的不同组件。我与合作者在进程内内存隔离方面的两项工作 CETIS 和 PANIC 分别获 ACM CCS 2022 最佳论文提名奖和 ACM CCS 2023 杰出论文奖。"
   },
   "admissions": {
     "overview": {
