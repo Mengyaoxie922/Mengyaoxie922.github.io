@@ -1,7 +1,7 @@
 {
   "introduction": {
     "en": "I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences (ICT), where I supervise master’s students. I earned my PhD in computer architecture at ICT in 2022. My research focuses on dynamic compilation and systems security. I work on improving the performance of cross-ISA binary translation and using processor hardware features to strengthen system security. At ACM CCS (CCF-A), my first-author paper received a Best Paper Honorable Mention in 2022, and my co-first-author paper received a Distinguished Paper Award in 2023.",
-    "zh": "我是中国科学院计算技术研究所副研究员、硕士生导师，2022 年在计算所获得计算机系统结构专业博士学位。我主要研究动态编译与系统安全，关注跨指令集二进制翻译的性能优化，以及如何利用处理器的硬件机制提升系统安全性。在 ACM CCS（CCF-A）上，我以第一作者发表的论文 CETIS 获 2022 年最佳论文提名奖，以共同第一作者发表的论文 PANIC 获 2023 年杰出论文奖。"
+    "zh": "我是中国科学院计算技术研究所副研究员、硕士生导师，2022 年在计算所获得计算机系统结构专业博士学位。我主要研究动态编译与系统安全，关注跨指令集二进制翻译的性能优化，以及如何利用处理器的硬件机制提升系统安全性。我以第一作者发表的论文获 ACM CCS（CCF-A）2022 年最佳论文提名奖，以共同第一作者发表的论文获该会议 2023 年杰出论文奖。"
   },
   "admissions": {
     "overview": {
